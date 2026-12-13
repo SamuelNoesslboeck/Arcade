@@ -1,0 +1,3 @@
+"width_total" = 50mm
+"width_seg" = 5mm
+"length_seg" = 100mm

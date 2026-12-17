@@ -1,0 +1,6 @@
+# Third-party GrabCAD model: keep local, do not commit (see NOTICE.md)
+*
+!.gitignore
+!README.md
+!NOTICE.md
+!CREDITS_DRAFT.md
